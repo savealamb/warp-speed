@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#090909" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; media-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <link rel="icon" href="../mark.svg" />
+    <title>Warp Speed · Film</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #090909;
+        color: #fafafa;
+        font:
+          500 16px/1.4 system-ui,
+          sans-serif;
+        letter-spacing: -0.025em;
+      }
+      main {
+        width: min(94%, 1220px, 141svh);
+        margin: auto;
+        min-height: 100svh;
+        display: grid;
+        align-content: center;
+        gap: 20px;
+        padding: 24px 0;
+      }
+      header,
+      footer,
+      a {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+        padding-block: 8px;
+      }
+      a:hover {
+        text-decoration: underline;
+        text-underline-offset: 0.25em;
+      }
+      header a:first-child {
+        font-size: clamp(19px, 3vw, 26px);
+        font-weight: 650;
+        letter-spacing: -0.05em;
+      }
+      video {
+        width: 100%;
+        height: auto;
+        border-radius: 12px;
+        display: block;
+        background: #000;
+      }
+      footer {
+        color: #aeafb2;
+        font-size: 14px;
+        font-weight: 400;
+      }
+      summary {
+        cursor: pointer;
+      }
+      details {
+        color: #aeafb2;
+        max-width: 740px;
+        font-size: 14px;
+      }
+      @media (max-width: 500px) {
+        body {
+          font-size: 14px;
+        }
+        main {
+          gap: 10px;
+        }
+        footer {
+          font-size: 13px;
+        }
+        header img {
+          width: 26px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <a href="../"><img src="../mark.svg" width="34" alt="" />Warp Speed</a>
+        <a href="../">Compare prices <span aria-hidden="true">↗</span></a>
+      </header>
+      <video
+        aria-label="Warp Speed product demonstration"
+        width="1280"
+        height="720"
+        src="Warp-Speed.mp4"
+        poster="poster.jpg"
+        controls
+        playsinline
+        preload="none"
+      ></video>
+      <footer>
+        <span>18 seconds · Stereo</span><a href="Warp-Speed.mp4" download>Download MP4 ↓</a>
+      </footer>
+      <details>
+        <summary>Film description and pricing</summary>
+        <p>
+          A GPU spins into view. A search for one H100 for 24 hours narrows the directory to 100
+          estimates. The lowest hourly rate moves forward. The camera flies through the fan to a
+          simulated Spheron checkout. No rental is placed.
+        </p>
+        <p>
+          The December 15, 2026 GPUprice snapshot estimated $31.20 on Spheron and $64.56 on Runpod for 24
+          hours, a 51.7% difference. These estimates cover GPU charges only. Prices and availability can
+          change.
+        </p>
+      </details>
+    </main>
+  </body>
+</html>

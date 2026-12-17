@@ -1,0 +1,13 @@
+Warp Speed data credits
+
+VM plans, provider locations, directory entries and payment methods include
+data from BestVPSHosting.net, adapted by Warp Speed.
+https://bestvpshosting.net/data/
+
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+Warp Speed matches provider identities, normalizes plan and payment
+labels, filters incomplete plans, maps locations and compares prices.
+Some payment details come directly from the provider. The original data
+publisher does not endorse these changes or the resulting comparisons.
